@@ -1,4 +1,4 @@
-## Jul 4, 2017
+### Jul 4, 2017
 
 So far the authentication is a bit of a mess. Two approaches are implemented: token (JWT) based authentication via API access and session based login via flask-login. 
 
